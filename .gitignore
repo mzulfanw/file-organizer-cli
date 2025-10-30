@@ -1,0 +1,48 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build outputs
+*.test
+*.out
+*.log
+*.tmp
+*.bak
+
+# Compiled binary
+file-organizer
+/dist/
+bin/
+build/
+out/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories (for vendoring)
+vendor/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+# Coverage and profiling files
+coverage.*
+*.cover
+*.cov
+*.prof
+*.profile
+
+# Temporary test data
+/testdata/
+temp/
+.tmp/
